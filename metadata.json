@@ -1,0 +1,8 @@
+{
+  "name": "SanskaraAI - Connect & Reflect",
+  "description": "A personal AI guide for reflection and connection, facilitating conversations through a real-time audio and text interface. It helps professionals onboard by asking a series of questions about their work and portfolio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
